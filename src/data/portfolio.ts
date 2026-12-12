@@ -114,9 +114,9 @@ export const PROJECTS: ProjectItem[] = [
     accessType: 'public-github',
     accessLabel: 'View code on GitHub',
     githubUrl: 'https://github.com/youngGeeky/product-use-cluster-mapping-tool-minigrid',
-    image: '/src/assets/images/project_pucmt_geospatial_1797106656144.jpg',
+    image: '/assets/aistudio/nightlight_spain_pucmt.jpg',
     imageAlt:
-      'Nighttime satellite visualization of the African continent showing electrification clusters and coordinate grid lines',
+      'NASA Black Marble VNP46A4 nighttime-light satellite raster tile showing electrification clusters across North Africa and the Iberian Peninsula',
     aspectClass: 'aspect-[4/3]',
     architectureSummary:
       'Spatial scoring pipeline ingesting NASA Black Marble VNP46A4 annual nighttime-light rasters via Rasterio and GeoPandas, indexed in PostgreSQL/PostGIS with Redis spatial query caching and served to an interactive React/Leaflet investment exploration interface.',
