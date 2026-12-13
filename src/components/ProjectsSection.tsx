@@ -11,7 +11,7 @@ interface ProjectsSectionProps {
 
 const FILTER_TABS: { id: ProjectCategory; label: string }[] = [
   { id: 'all', label: 'All systems' },
-  { id: 'backend', label: 'Backend & mobile' },
+  { id: 'backend', label: 'Backend & web' },
   { id: 'ai', label: 'Applied AI' },
   { id: 'geospatial', label: 'Geospatial & quant' },
 ];
@@ -164,14 +164,28 @@ export function ProjectsSection({
                     </p>
 
                     <div className="flex flex-wrap items-center justify-between gap-3">
-                      <button
-                        type="button"
-                        onClick={() => onSelectProject(project)}
-                        className="inline-flex items-center gap-1.5 text-sm font-medium text-[#09090B] hover:text-[#2563EB] transition-colors duration-150 whitespace-nowrap cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2563EB]"
-                      >
-                        <span>Architecture &amp; details</span>
-                        <ArrowUpRight className="w-4 h-4" />
-                      </button>
+                      <div className="flex flex-wrap items-center gap-4">
+                        <button
+                          type="button"
+                          onClick={() => onSelectProject(project)}
+                          className="inline-flex items-center gap-1.5 text-sm font-medium text-[#09090B] hover:text-[#2563EB] transition-colors duration-150 whitespace-nowrap cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2563EB]"
+                        >
+                          <span>Architecture &amp; details</span>
+                          <ArrowUpRight className="w-4 h-4" />
+                        </button>
+
+                        {project.liveUrl ? (
+                          <a
+                            href={project.liveUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 text-sm font-medium text-[#2563EB] hover:text-[#1D4ED8] transition-colors duration-150 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2563EB]"
+                          >
+                            <span>Visit live app</span>
+                            <ArrowUpRight className="w-4 h-4" />
+                          </a>
+                        ) : null}
+                      </div>
 
                       {project.accessType === 'private-request' ? (
                         <button

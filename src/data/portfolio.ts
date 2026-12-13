@@ -13,6 +13,7 @@ export interface ProjectItem {
   accessType: 'public-github' | 'private-request' | 'strategy';
   accessLabel: string;
   githubUrl?: string;
+  liveUrl?: string;
   image: string;
   imageAlt: string;
   aspectClass: string;
@@ -39,7 +40,7 @@ export interface SkillGroup {
 }
 
 export const PROFILE = {
-  name: 'Tomiwa',
+  name: 'Omotomiwa Olododo',
   email: 'omotomiwar@gmail.com',
   githubUrl: 'https://github.com/youngGeeky',
   headline: 'Building backend systems and applied AI, shipped end to end.',
@@ -54,7 +55,7 @@ export const KEY_METRICS = [
   {
     value: '04',
     label: 'Production Systems Shipped',
-    context: 'Mobile, web, geospatial, and quantitative engines',
+    context: 'Backend, web, geospatial, and quantitative engines',
   },
   {
     value: '54',
@@ -80,23 +81,24 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Sportsavvy',
     subtitle: 'Football prediction and reputation platform · Founder and lead developer',
     category: 'backend',
-    categoryLabel: 'Backend & Mobile',
+    categoryLabel: 'Backend & Web',
     lead: 'Users make football predictions that build a permanent, verifiable track record.',
     highlights: [
-      'Built solo: Flutter mobile app, web app, and a Python/FastAPI backend on an Ubuntu VPS.',
+      'Grew the live platform to 215 users.',
+      'Built the web application and Python/FastAPI backend deployed on an Ubuntu VPS.',
       'Paystack subscription billing with three tiers, plus an affiliate system with referral links, percentage commissions, a 30-day payout hold and an admin dashboard.',
-      'HTTPS universal deep linking between web and mobile.',
     ],
-    stack: ['FastAPI', 'Flutter', 'Paystack', 'VPS deployment'],
+    stack: ['FastAPI', 'Paystack', 'VPS deployment'],
     accessType: 'private-request',
     accessLabel: 'Code is private. Access available on request.',
+    liveUrl: 'https://www.sportsavvy.app',
     image: '/src/assets/images/project_sportsavvy_showcase_1797106654333.jpg',
     imageAlt:
-      'Sportsavvy football prediction platform shown across a minimalist laptop and smartphone on dark architectural slate',
+      'Sportsavvy football prediction platform interface displayed on dark architectural slate',
     aspectClass: 'aspect-[16/9]',
     featured: true,
     architectureSummary:
-      'End-to-end solo product architecture combining a cross-platform Flutter client, responsive web companion, and an asynchronous Python/FastAPI backend deployed on Ubuntu. Integrates Paystack webhook-verified three-tier billing, referral commission ledgers with 30-day escrow holds, and verified HTTPS universal links.',
+      'Production web platform serving 215 users with an asynchronous Python/FastAPI backend deployed on Ubuntu. Integrates Paystack webhook-verified three-tier subscription billing, affiliate referral links with percentage commissions, a 30-day payout hold ledger, and an admin dashboard.',
   },
   {
     id: 'pucmt',

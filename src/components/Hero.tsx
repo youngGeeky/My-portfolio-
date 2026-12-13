@@ -12,7 +12,7 @@ export function Hero() {
           <div className="lg:col-span-7 flex flex-col justify-between py-2">
             <div>
               <p className="text-sm font-medium text-[#52525B] mb-5">
-                Lagos State University · Computer Science
+                {PROFILE.name} · Lagos State University · Computer Science
               </p>
 
               <h1
@@ -57,7 +57,7 @@ export function Hero() {
               <SafeImage
                 src={PROFILE.heroImage}
                 alt={PROFILE.heroImageAlt}
-                fallbackTitle="Tomiwa — Engineering Studio"
+                fallbackTitle="Omotomiwa Olododo — Engineering Studio"
                 className="w-full h-full lg:h-full object-cover"
               />
             </div>

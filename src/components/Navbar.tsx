@@ -27,7 +27,7 @@ export function Navbar({ onOpenContact }: NavbarProps) {
           href="#top"
           className="font-display text-lg font-bold tracking-tight text-[#09090B] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2563EB]"
         >
-          Tomiwa
+          Omotomiwa Olododo
         </a>
 
         {/* Zone 2: 4 clean single-line text navigation links */}
